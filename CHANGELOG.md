@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.0](https://github.com/chubchubsancho/ansible-pi-hole/compare/v2.4.0...v2.5.0) (2026-12-21)
+
+
+### Features
+
+* **pi-hole:** update dependency pi-hole/pi-hole to v6.7 ([f1e929b](https://github.com/chubchubsancho/ansible-pi-hole/commit/f1e929be2ce7834d82b502fd4741b29f9abad8c9))
+
 ## [2.4.0](https://github.com/chubchubsancho/ansible-pi-hole/compare/v2.3.0...v2.4.0) (2026-11-13)
 
 
